@@ -1,0 +1,12 @@
+\begin{figure}[!htbp]\centering
+\begin{tikzpicture}[font=\small,node distance=8mm,
+ caja/.style={draw=azul,rounded corners=1pt,align=center,minimum height=12mm,text width=3.5cm}]
+\node[caja] (pc) {PC de simulación y OPC\\192.168.10.10};
+\node[caja,right=of pc] (sw) {Switch Ethernet\\Red 192.168.10.0/24};
+\node[caja,right=of sw] (plc) {CompactLogix L33ER\\192.168.10.20};
+\node[caja,below=of sw] (hmi) {PC SCADA opcional\\192.168.10.30};
+\draw[thick] (pc)--(sw);\draw[thick] (sw)--(plc);\draw[thick,dashed] (sw)--(hmi);
+\end{tikzpicture}
+\caption{Plano de conexión Ethernet.}\label{fig:plano_red}
+\end{figure}
+Cada línea representa un cable Ethernet con conectores RJ45. El cliente OPC UA del puente accede al servidor. El driver del servidor utiliza EtherNet/IP hacia el PLC. Si SCADA se ejecuta en la misma PC que el servidor, se utiliza solo la conexión física entre la PC y el switch.

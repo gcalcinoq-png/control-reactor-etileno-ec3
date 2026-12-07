@@ -1,0 +1,2 @@
+Destino,Modo,Simulado_s,Reloj_s,Llamada_completa_s,Ts_s,Periodo_mediano_s,Periodo_min_s,Periodo_max_s,Retraso_max_s,RTT_prom_s,RTT_max_s,Acuses,Perdidas,Delta_u_max_W,RTT_arranque_s
+matlab,5,10,10.0135207,30.5679342,0.2,0.18534665,0.0342834000000014,0.4663382,1.2624478,0,0,51,0,0,0

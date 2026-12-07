@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="24.00" TargetName="RXA_Etileno_Auditado" TargetType="Program" ContainsContext="true" ExportOptions="References NoRawData DecoratedData Context Dependencies">
+<Controller Use="Context" Name="OfflineContext"><DataTypes Use="Context"/><Programs Use="Context">
+<Program Use="Target" Name="RXA_Etileno_Auditado" TestEdits="false" MainRoutineName="Main" Disabled="false" Class="Standard"><Tags>
+<Tag Name="AbsE" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="AbsEd" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Age" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Alarm" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Bgain" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="CmdTw" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Conc" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Dt" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Edot" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Error" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Excess" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Exponent" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="FaultLatched" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Fconc" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="FilterA" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Fnom" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Frame" TagType="Base" DataType="REAL" Dimensions="48" Radix="Float" Constant="false" ExternalAccess="None"><Description>Copia consistente de entrada</Description><Data Format="Decorated">
+<Array DataType="REAL" Dimensions="48" Radix="Float">
+<Element Index="[0]" Value="0"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+<Element Index="[20]" Value="0"/>
+<Element Index="[21]" Value="0"/>
+<Element Index="[22]" Value="0"/>
+<Element Index="[23]" Value="0"/>
+<Element Index="[24]" Value="0"/>
+<Element Index="[25]" Value="0"/>
+<Element Index="[26]" Value="0"/>
+<Element Index="[27]" Value="0"/>
+<Element Index="[28]" Value="0"/>
+<Element Index="[29]" Value="0"/>
+<Element Index="[30]" Value="0"/>
+<Element Index="[31]" Value="0"/>
+<Element Index="[32]" Value="0"/>
+<Element Index="[33]" Value="0"/>
+<Element Index="[34]" Value="0"/>
+<Element Index="[35]" Value="0"/>
+<Element Index="[36]" Value="0"/>
+<Element Index="[37]" Value="0"/>
+<Element Index="[38]" Value="0"/>
+<Element Index="[39]" Value="0"/>
+<Element Index="[40]" Value="0"/>
+<Element Index="[41]" Value="0"/>
+<Element Index="[42]" Value="0"/>
+<Element Index="[43]" Value="0"/>
+<Element Index="[44]" Value="0"/>
+<Element Index="[45]" Value="0"/>
+<Element Index="[46]" Value="0"/>
+<Element Index="[47]" Value="0"/>
+</Array>
+</Data></Tag>
+<Tag Name="FrameValid" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Gamma" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Gc" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Gt" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="HashA" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="HashB" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="HeatFactor" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="HiBits" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="HiU" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Iacc" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Idx" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Inext" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="InitDone" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Iused" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Kadapt" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Kinetic" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Kused" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="LastSeq" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="LastTime" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="LoBits" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="LoU" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Mode" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="NewMode" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="PrevT" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="PrevU" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Qactual" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="RX_Enable" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read/Write"><Description>Permiso de ensayo VIRTUAL</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="RX_In" TagType="Base" DataType="REAL" Dimensions="48" Radix="Float" Constant="false" ExternalAccess="Read/Write"><Description>Simulink escribe trama RXA v5 completa</Description><Data Format="Decorated">
+<Array DataType="REAL" Dimensions="48" Radix="Float">
+<Element Index="[0]" Value="0"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+<Element Index="[20]" Value="0"/>
+<Element Index="[21]" Value="0"/>
+<Element Index="[22]" Value="0"/>
+<Element Index="[23]" Value="0"/>
+<Element Index="[24]" Value="0"/>
+<Element Index="[25]" Value="0"/>
+<Element Index="[26]" Value="0"/>
+<Element Index="[27]" Value="0"/>
+<Element Index="[28]" Value="0"/>
+<Element Index="[29]" Value="0"/>
+<Element Index="[30]" Value="0"/>
+<Element Index="[31]" Value="0"/>
+<Element Index="[32]" Value="0"/>
+<Element Index="[33]" Value="0"/>
+<Element Index="[34]" Value="0"/>
+<Element Index="[35]" Value="0"/>
+<Element Index="[36]" Value="0"/>
+<Element Index="[37]" Value="0"/>
+<Element Index="[38]" Value="0"/>
+<Element Index="[39]" Value="0"/>
+<Element Index="[40]" Value="0"/>
+<Element Index="[41]" Value="0"/>
+<Element Index="[42]" Value="0"/>
+<Element Index="[43]" Value="0"/>
+<Element Index="[44]" Value="0"/>
+<Element Index="[45]" Value="0"/>
+<Element Index="[46]" Value="0"/>
+<Element Index="[47]" Value="0"/>
+</Array>
+</Data></Tag>
+<Tag Name="RX_Out" TagType="Base" DataType="REAL" Dimensions="20" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>PLC publica respuesta con checksum</Description><Data Format="Decorated">
+<Array DataType="REAL" Dimensions="20" Radix="Float">
+<Element Index="[0]" Value="0"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+</Array>
+</Data></Tag>
+<Tag Name="RawU" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Ref" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Reply" TagType="Base" DataType="REAL" Dimensions="20" Radix="Float" Constant="false" ExternalAccess="None"><Description>Instantanea de salida</Description><Data Format="Decorated">
+<Array DataType="REAL" Dimensions="20" Radix="Float">
+<Element Index="[0]" Value="0"/>
+<Element Index="[1]" Value="0"/>
+<Element Index="[2]" Value="0"/>
+<Element Index="[3]" Value="0"/>
+<Element Index="[4]" Value="0"/>
+<Element Index="[5]" Value="0"/>
+<Element Index="[6]" Value="0"/>
+<Element Index="[7]" Value="0"/>
+<Element Index="[8]" Value="0"/>
+<Element Index="[9]" Value="0"/>
+<Element Index="[10]" Value="0"/>
+<Element Index="[11]" Value="0"/>
+<Element Index="[12]" Value="0"/>
+<Element Index="[13]" Value="0"/>
+<Element Index="[14]" Value="0"/>
+<Element Index="[15]" Value="0"/>
+<Element Index="[16]" Value="0"/>
+<Element Index="[17]" Value="0"/>
+<Element Index="[18]" Value="0"/>
+<Element Index="[19]" Value="0"/>
+</Array>
+</Data></Tag>
+<Tag Name="SCADA_Alarma" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Automatico" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read Only"><Description>Supervision RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_C_molm3" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Edad_s" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_EnlaceOK" TagType="Base" DataType="BOOL" Radix="Decimal" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="BOOL" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Error_K" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Ganancia" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Modo" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read Only"><Description>Supervision RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Q_kW" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Referencia_K" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Superficie" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_T_C" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_T_K" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_Tw_K" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision RXA v5</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SCADA_U_kW" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="Read Only"><Description>Supervision de solo lectura</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="SatS" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="ScanAge" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="SeqIn" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+<Tag Name="Surface" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Temp" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="TwMax" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="TwMin" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Umax" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Vf" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="Watchdog" TagType="Base" DataType="REAL" Radix="Float" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="REAL" Radix="Float" Value="0"/>
+</Data></Tag>
+<Tag Name="WordBits" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="None"><Description>Calculo interno</Description><Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data></Tag>
+</Tags><Routines><Routine Name="Main" Type="ST"><STContent>
+<Line Number="0"><![CDATA[// Main - programa RXA_Etileno_Auditado. Tarea PERIODICA de 10 ms.]]></Line>
+<Line Number="1"><![CDATA[// RXA v5, arreglos REAL[48]/REAL[20]. Calculo una vez por nueva muestra.]]></Line>
+<Line Number="2"><![CDATA[// HIL virtual. Sin asignaciones a salidas fisicas.]]></Line>
+<Line Number="3"><![CDATA[IF NOT InitDone THEN]]></Line>
+<Line Number="4"><![CDATA[    InitDone := TRUE;]]></Line>
+<Line Number="5"><![CDATA[    Umax := 65000.0;]]></Line>
+<Line Number="6"><![CDATA[    TwMin := 280.0;]]></Line>
+<Line Number="7"><![CDATA[    Watchdog := 1.2;]]></Line>
+<Line Number="8"><![CDATA[END_IF;]]></Line>
+<Line Number="9"><![CDATA[IF NOT RX_Enable THEN]]></Line>
+<Line Number="10"><![CDATA[    LastSeq := -1;]]></Line>
+<Line Number="11"><![CDATA[    LastTime := 0.0;]]></Line>
+<Line Number="12"><![CDATA[    Age := 0.0;]]></Line>
+<Line Number="13"><![CDATA[    ScanAge := 0;]]></Line>
+<Line Number="14"><![CDATA[    FaultLatched := FALSE;]]></Line>
+<Line Number="15"><![CDATA[    Alarm := 0;]]></Line>
+<Line Number="16"><![CDATA[    Mode := 0;]]></Line>
+<Line Number="17"><![CDATA[    Temp := 0.0;]]></Line>
+<Line Number="18"><![CDATA[    Conc := 0.0;]]></Line>
+<Line Number="19"><![CDATA[    Qactual := 0.0;]]></Line>
+<Line Number="20"><![CDATA[    Ref := 0.0;]]></Line>
+<Line Number="21"><![CDATA[    Error := 0.0;]]></Line>
+<Line Number="22"><![CDATA[    Surface := 0.0;]]></Line>
+<Line Number="23"><![CDATA[    Iacc := 0.0;]]></Line>
+<Line Number="24"><![CDATA[    Iused := 0.0;]]></Line>
+<Line Number="25"><![CDATA[    Vf := 0.0;]]></Line>
+<Line Number="26"><![CDATA[    Fnom := 0.0;]]></Line>
+<Line Number="27"><![CDATA[    Kused := 0.0;]]></Line>
+<Line Number="28"><![CDATA[    Kadapt := 0.0;]]></Line>
+<Line Number="29"><![CDATA[    PrevU := 0.0;]]></Line>
+<Line Number="30"><![CDATA[    CmdTw := 0.0;]]></Line>
+<Line Number="31"><![CDATA[ELSE]]></Line>
+<Line Number="32"><![CDATA[    IF ScanAge < 3001 THEN ScanAge := ScanAge + 1; END_IF;]]></Line>
+<Line Number="33"><![CDATA[    Age := ScanAge * 0.01;]]></Line>
+<Line Number="34"><![CDATA[    CPS(RX_In[0], Frame[0], 48);]]></Line>
+<Line Number="35"><![CDATA[    FrameValid := (Frame[0] >= 1.0) AND (Frame[0] <= 10000000.0)]]></Line>
+<Line Number="36"><![CDATA[        AND (Frame[47] = Frame[0]) AND (Frame[42] = 5.0) AND (Frame[43] = 32705.0);]]></Line>
+<Line Number="37"><![CDATA[    IF FrameValid AND (Frame[0] <> LastSeq) THEN]]></Line>
+<Line Number="38"><![CDATA[        HashA := 0; HashB := 0;]]></Line>
+<Line Number="39"><![CDATA[        FOR Idx := 0 TO 44 DO]]></Line>
+<Line Number="40"><![CDATA[            COP(Frame[Idx], WordBits, 1);]]></Line>
+<Line Number="41"><![CDATA[            LoBits := 0; HiBits := 0;]]></Line>
+<Line Number="42"><![CDATA[            BTD(WordBits, 0, LoBits, 0, 16); BTD(WordBits, 16, HiBits, 0, 16);]]></Line>
+<Line Number="43"><![CDATA[            HashA := (HashA + LoBits) MOD 65521; HashB := (HashB + HashA) MOD 65521;]]></Line>
+<Line Number="44"><![CDATA[            HashA := (HashA + HiBits) MOD 65521; HashB := (HashB + HashA) MOD 65521;]]></Line>
+<Line Number="45"><![CDATA[            IF NOT ((Frame[Idx] >= -1000000000.0) AND (Frame[Idx] <= 1000000000.0)) THEN]]></Line>
+<Line Number="46"><![CDATA[                FrameValid := FALSE;]]></Line>
+<Line Number="47"><![CDATA[            END_IF;]]></Line>
+<Line Number="48"><![CDATA[        END_FOR;]]></Line>
+<Line Number="49"><![CDATA[        FrameValid := FrameValid AND (Frame[45] = HashA) AND (Frame[46] = HashB);]]></Line>
+<Line Number="50"><![CDATA[        SeqIn := Frame[0];]]></Line>
+<Line Number="51"><![CDATA[        FrameValid := FrameValid AND (Frame[0] = SeqIn);]]></Line>
+<Line Number="52"><![CDATA[        IF LastSeq < 0 THEN]]></Line>
+<Line Number="53"><![CDATA[            FrameValid := FrameValid AND (SeqIn = 1) AND (Frame[1] = 0.0);]]></Line>
+<Line Number="54"><![CDATA[        ELSE]]></Line>
+<Line Number="55"><![CDATA[            FrameValid := FrameValid AND (SeqIn = LastSeq + 1);]]></Line>
+<Line Number="56"><![CDATA[        END_IF;]]></Line>
+<Line Number="57"><![CDATA[        IF FrameValid AND NOT FaultLatched THEN]]></Line>
+<Line Number="58"><![CDATA[            NewMode := Frame[8];]]></Line>
+<Line Number="59"><![CDATA[            Dt := Frame[32];]]></Line>
+<Line Number="60"><![CDATA[            Alarm := 0;]]></Line>
+<Line Number="61"><![CDATA[            IF NOT (((NewMode = 4) OR (NewMode = 5)) AND (Frame[8] = NewMode)]]></Line>
+<Line Number="62"><![CDATA[                AND (Dt >= 0.02) AND (Dt <= 5.0) AND (Frame[39] >= 3.0 * Dt)]]></Line>
+<Line Number="63"><![CDATA[                AND (Frame[39] <= 30.0) AND (Frame[19] > 0.0) AND (Frame[20] > 0.0)]]></Line>
+<Line Number="64"><![CDATA[                AND (Frame[34] > 0.0) AND (Frame[12] > 0.0) AND (Frame[13] > 0.0)]]></Line>
+<Line Number="65"><![CDATA[                AND (Frame[14] > 0.0) AND (Frame[35] > 0.0) AND (Frame[36] > Frame[35])]]></Line>
+<Line Number="66"><![CDATA[                AND (Frame[21] > 0.0) AND (Frame[22] > 0.0) AND (Frame[23] > 0.0)]]></Line>
+<Line Number="67"><![CDATA[                AND (Frame[24] >= 0.0) AND (Frame[25] >= 0.0) AND (Frame[26] > 0.0)]]></Line>
+<Line Number="68"><![CDATA[                AND (Frame[27] > 0.0) AND (Frame[28] >= 0.0) AND (Frame[29] >= 0.0)]]></Line>
+<Line Number="69"><![CDATA[                AND (Frame[41] >= Frame[22]) AND (Frame[44] > 0.0)]]></Line>
+<Line Number="70"><![CDATA[                AND (Frame[9] > 0.0) AND (Frame[15] > Frame[9])]]></Line>
+<Line Number="71"><![CDATA[                AND (Frame[30] >= 0.0) AND (Frame[31] > Frame[30])]]></Line>
+<Line Number="72"><![CDATA[                AND (Frame[33] > 0.0) AND (Frame[40] >= -Frame[33]) AND (Frame[40] <= Frame[33])]]></Line>
+<Line Number="73"><![CDATA[                AND (Frame[10] >= 0.0) AND (Frame[11] >= 0.0)]]></Line>
+<Line Number="74"><![CDATA[                AND (Frame[16] > 0.0) AND (Frame[17] >= 0.0)) THEN Alarm := 1; END_IF;]]></Line>
+<Line Number="75"><![CDATA[            IF (LastSeq >= 1) AND (NewMode <> Mode) THEN Alarm := 7; END_IF;]]></Line>
+<Line Number="76"><![CDATA[            IF (LastSeq >= 1) AND ((Frame[1] - LastTime < 0.75 * Dt)]]></Line>
+<Line Number="77"><![CDATA[                OR (Frame[1] - LastTime > 1.25 * Dt)) THEN Alarm := 3; END_IF;]]></Line>
+<Line Number="78"><![CDATA[            IF (Frame[3] < Frame[35]) OR (Frame[3] > Frame[36]) OR]]></Line>
+<Line Number="79"><![CDATA[                (Frame[5] < Frame[35]) OR (Frame[5] > Frame[36]) OR]]></Line>
+<Line Number="80"><![CDATA[                (Frame[2] < 0.0) OR (Frame[2] > Frame[37]) OR]]></Line>
+<Line Number="81"><![CDATA[                (Frame[4] < 0.0) OR (Frame[4] > Frame[38]) THEN Alarm := 5; END_IF;]]></Line>
+<Line Number="82"><![CDATA[            IF Alarm = 0 THEN]]></Line>
+<Line Number="83"><![CDATA[                Mode := NewMode;]]></Line>
+<Line Number="84"><![CDATA[                Conc := Frame[2]; Temp := Frame[3]; Qactual := Frame[4]; Ref := Frame[5];]]></Line>
+<Line Number="85"><![CDATA[                TwMin := Frame[9]; TwMax := Frame[15];]]></Line>
+<Line Number="86"><![CDATA[                Umax := Frame[31]; Watchdog := Frame[39];]]></Line>
+<Line Number="87"><![CDATA[                Exponent := Frame[13] * (1.0 / Frame[14] - 1.0 / Temp);]]></Line>
+<Line Number="88"><![CDATA[                IF (Exponent < -30.0) OR (Exponent > 30.0) THEN Alarm := 2; END_IF;]]></Line>
+<Line Number="89"><![CDATA[            END_IF;]]></Line>
+<Line Number="90"><![CDATA[            IF Alarm = 0 THEN]]></Line>
+<Line Number="91"><![CDATA[                // Derivada filtrada y modelo nominal de tres estados (actividad 1).]]></Line>
+<Line Number="92"><![CDATA[                IF LastSeq < 0 THEN]]></Line>
+<Line Number="93"><![CDATA[                    Iacc := Frame[40]; Kadapt := Frame[22]; Vf := 0.0;]]></Line>
+<Line Number="94"><![CDATA[                ELSE]]></Line>
+<Line Number="95"><![CDATA[                    FilterA := EXP(-Dt / Frame[34]);]]></Line>
+<Line Number="96"><![CDATA[                    Vf := FilterA * Vf + (1.0 - FilterA) * (Temp - PrevT) / Dt;]]></Line>
+<Line Number="97"><![CDATA[                END_IF;]]></Line>
+<Line Number="98"><![CDATA[                Kinetic := Frame[12] * EXP(Exponent);]]></Line>
+<Line Number="99"><![CDATA[                Fconc := Frame[10] * (Frame[11] - Conc) - Kinetic * Conc;]]></Line>
+<Line Number="100"><![CDATA[                HeatFactor := Frame[16] - Frame[25] * (Temp - Frame[14]);]]></Line>
+<Line Number="101"><![CDATA[                Gc := HeatFactor * Kinetic;]]></Line>
+<Line Number="102"><![CDATA[                Gt := HeatFactor * Kinetic * Conc * Frame[13] / (Temp * Temp)]]></Line>
+<Line Number="103"><![CDATA[                    - Frame[17] - Frame[25] * Kinetic * Conc;]]></Line>
+<Line Number="104"><![CDATA[                Bgain := 1.0 / (Frame[19] * Frame[20]);]]></Line>
+<Line Number="105"><![CDATA[                Fnom := Gc * Fconc + Gt * Vf + Bgain * Qactual;]]></Line>
+<Line Number="106"><![CDATA[                Error := Temp - Ref; Edot := Vf - Frame[6]; Iused := Iacc;]]></Line>
+<Line Number="107"><![CDATA[                Gamma := 0.0; Kused := Frame[22];]]></Line>
+<Line Number="108"><![CDATA[                IF Mode = 5 THEN Gamma := Frame[24]; Kused := Kadapt; END_IF;]]></Line>
+<Line Number="109"><![CDATA[                Surface := Edot + Frame[21] * Error + Gamma * Iacc;]]></Line>
+<Line Number="110"><![CDATA[                SatS := Surface / Frame[23];]]></Line>
+<Line Number="111"><![CDATA[                IF SatS > 1.0 THEN SatS := 1.0; END_IF;]]></Line>
+<Line Number="112"><![CDATA[                IF SatS < -1.0 THEN SatS := -1.0; END_IF;]]></Line>
+<Line Number="113"><![CDATA[                // Potencia factible por limites de Tw y del mando.]]></Line>
+<Line Number="114"><![CDATA[                LoU := Frame[44] * (Temp - TwMax);]]></Line>
+<Line Number="115"><![CDATA[                HiU := Frame[44] * (Temp - TwMin);]]></Line>
+<Line Number="116"><![CDATA[                IF LoU < Frame[30] THEN LoU := Frame[30]; END_IF;]]></Line>
+<Line Number="117"><![CDATA[                IF HiU > Umax THEN HiU := Umax; END_IF;]]></Line>
+<Line Number="118"><![CDATA[                IF LoU > HiU THEN Alarm := 6; END_IF;]]></Line>
+<Line Number="119"><![CDATA[                RawU := (Fnom - Frame[7] + Frame[21] * Edot + Gamma * Error + Kused * SatS) / Bgain;]]></Line>
+<Line Number="120"><![CDATA[                IF Mode = 5 THEN]]></Line>
+<Line Number="121"><![CDATA[                    Inext := Iacc;]]></Line>
+<Line Number="122"><![CDATA[                    IF NOT (((RawU >= HiU) AND (Error > 0.0)) OR ((RawU <= LoU) AND (Error < 0.0))) THEN]]></Line>
+<Line Number="123"><![CDATA[                        Inext := Iacc + Dt * Error;]]></Line>
+<Line Number="124"><![CDATA[                        IF Inext > Frame[33] THEN Inext := Frame[33]; END_IF;]]></Line>
+<Line Number="125"><![CDATA[                        IF Inext < -Frame[33] THEN Inext := -Frame[33]; END_IF;]]></Line>
+<Line Number="126"><![CDATA[                    END_IF;]]></Line>
+<Line Number="127"><![CDATA[                    RawU := RawU + Gamma * ((Inext - Iacc) / Dt - Error) / Bgain;]]></Line>
+<Line Number="128"><![CDATA[                    Iacc := Inext;]]></Line>
+<Line Number="129"><![CDATA[                END_IF;]]></Line>
+<Line Number="130"><![CDATA[                IF NOT ((RawU >= -1000000000.0) AND (RawU <= 1000000000.0)) THEN Alarm := 2; END_IF;]]></Line>
+<Line Number="131"><![CDATA[                IF Alarm = 0 THEN]]></Line>
+<Line Number="132"><![CDATA[                    PrevU := RawU;]]></Line>
+<Line Number="133"><![CDATA[                    IF PrevU > HiU THEN PrevU := HiU; END_IF;]]></Line>
+<Line Number="134"><![CDATA[                    IF PrevU < LoU THEN PrevU := LoU; END_IF;]]></Line>
+<Line Number="135"><![CDATA[                    CmdTw := Temp - PrevU / Frame[44];]]></Line>
+<Line Number="136"><![CDATA[                    IF CmdTw > TwMax THEN CmdTw := TwMax; END_IF;]]></Line>
+<Line Number="137"><![CDATA[                    IF CmdTw < TwMin THEN CmdTw := TwMin; END_IF;]]></Line>
+<Line Number="138"><![CDATA[                    IF Mode = 5 THEN]]></Line>
+<Line Number="139"><![CDATA[                        AbsE := Error; IF AbsE < 0.0 THEN AbsE := -AbsE; END_IF;]]></Line>
+<Line Number="140"><![CDATA[                        AbsEd := Edot; IF AbsEd < 0.0 THEN AbsEd := -AbsEd; END_IF;]]></Line>
+<Line Number="141"><![CDATA[                        Excess := AbsE / Frame[26] - 1.0;]]></Line>
+<Line Number="142"><![CDATA[                        IF AbsEd / Frame[27] - 1.0 > Excess THEN Excess := AbsEd / Frame[27] - 1.0; END_IF;]]></Line>
+<Line Number="143"><![CDATA[                        IF Excess < 0.0 THEN Excess := 0.0; END_IF;]]></Line>
+<Line Number="144"><![CDATA[                        IF ((RawU >= HiU) AND (Surface > 0.0)) OR ((RawU <= LoU) AND (Surface < 0.0)) THEN]]></Line>
+<Line Number="145"><![CDATA[                            Excess := 0.0;]]></Line>
+<Line Number="146"><![CDATA[                        END_IF;]]></Line>
+<Line Number="147"><![CDATA[                        Kadapt := Kadapt + Dt * (Frame[28] * Excess - Frame[29] * (Kadapt - Frame[22]));]]></Line>
+<Line Number="148"><![CDATA[                        IF Kadapt < Frame[22] THEN Kadapt := Frame[22]; END_IF;]]></Line>
+<Line Number="149"><![CDATA[                        IF Kadapt > Frame[41] THEN Kadapt := Frame[41]; END_IF;]]></Line>
+<Line Number="150"><![CDATA[                    END_IF;]]></Line>
+<Line Number="151"><![CDATA[                    PrevT := Temp;]]></Line>
+<Line Number="152"><![CDATA[                END_IF;]]></Line>
+<Line Number="153"><![CDATA[            END_IF;]]></Line>
+<Line Number="154"><![CDATA[            LastSeq := SeqIn;]]></Line>
+<Line Number="155"><![CDATA[            LastTime := Frame[1];]]></Line>
+<Line Number="156"><![CDATA[            ScanAge := 0;]]></Line>
+<Line Number="157"><![CDATA[            Age := 0.0;]]></Line>
+<Line Number="158"><![CDATA[            IF Alarm <> 0 THEN FaultLatched := TRUE; END_IF;]]></Line>
+<Line Number="159"><![CDATA[        END_IF;]]></Line>
+<Line Number="160"><![CDATA[    END_IF;]]></Line>
+<Line Number="161"><![CDATA[    IF (Age > Watchdog) AND NOT FaultLatched THEN Alarm := 4; FaultLatched := TRUE; END_IF;]]></Line>
+<Line Number="162"><![CDATA[    IF FaultLatched THEN]]></Line>
+<Line Number="163"><![CDATA[        // Mando de contingencia exclusivamente virtual; gateway aborta al detectar alarma.]]></Line>
+<Line Number="164"><![CDATA[        PrevU := Umax; CmdTw := TwMin;]]></Line>
+<Line Number="165"><![CDATA[    END_IF;]]></Line>
+<Line Number="166"><![CDATA[END_IF;]]></Line>
+<Line Number="167"><![CDATA[]]></Line>
+<Line Number="168"><![CDATA[Reply[0] := LastSeq; Reply[1] := PrevU; Reply[2] := Error;]]></Line>
+<Line Number="169"><![CDATA[Reply[3] := Surface; Reply[4] := Iused; Reply[5] := Alarm;]]></Line>
+<Line Number="170"><![CDATA[Reply[6] := Vf; Reply[7] := Fnom; Reply[8] := Kused;]]></Line>
+<Line Number="171"><![CDATA[Reply[9] := Dt; Reply[10] := Mode; Reply[11] := LastTime; Reply[12] := Age;]]></Line>
+<Line Number="172"><![CDATA[Reply[13] := Conc; Reply[14] := Temp; Reply[15] := Qactual; Reply[16] := 5.0;]]></Line>
+<Line Number="173"><![CDATA[HashA := 0; HashB := 0;]]></Line>
+<Line Number="174"><![CDATA[FOR Idx := 0 TO 16 DO]]></Line>
+<Line Number="175"><![CDATA[    COP(Reply[Idx], WordBits, 1);]]></Line>
+<Line Number="176"><![CDATA[    LoBits := 0; HiBits := 0;]]></Line>
+<Line Number="177"><![CDATA[    BTD(WordBits, 0, LoBits, 0, 16); BTD(WordBits, 16, HiBits, 0, 16);]]></Line>
+<Line Number="178"><![CDATA[    HashA := (HashA + LoBits) MOD 65521; HashB := (HashB + HashA) MOD 65521;]]></Line>
+<Line Number="179"><![CDATA[    HashA := (HashA + HiBits) MOD 65521; HashB := (HashB + HashA) MOD 65521;]]></Line>
+<Line Number="180"><![CDATA[END_FOR;]]></Line>
+<Line Number="181"><![CDATA[Reply[17] := HashA; Reply[18] := HashB; Reply[19] := LastSeq;]]></Line>
+<Line Number="182"><![CDATA[CPS(Reply[0], RX_Out[0], 20);]]></Line>
+<Line Number="183"><![CDATA[SCADA_T_K := Temp; SCADA_T_C := Temp - 273.15; SCADA_C_molm3 := Conc;]]></Line>
+<Line Number="184"><![CDATA[SCADA_Q_kW := Qactual / 1000.0; SCADA_U_kW := PrevU / 1000.0; SCADA_Tw_K := CmdTw;]]></Line>
+<Line Number="185"><![CDATA[SCADA_Referencia_K := Ref; SCADA_Error_K := Error; SCADA_Superficie := Surface;]]></Line>
+<Line Number="186"><![CDATA[SCADA_Ganancia := Kused; SCADA_Modo := Mode;]]></Line>
+<Line Number="187"><![CDATA[SCADA_Alarma := Alarm; SCADA_Edad_s := Age;]]></Line>
+<Line Number="188"><![CDATA[SCADA_EnlaceOK := RX_Enable AND (LastSeq >= 1) AND (Age <= Watchdog) AND NOT FaultLatched;]]></Line>
+<Line Number="189"><![CDATA[SCADA_Automatico := SCADA_EnlaceOK;]]></Line>
+</STContent></Routine></Routines></Program></Programs></Controller></RSLogix5000Content>

@@ -1,0 +1,16 @@
+Tag,Tipo,Unidad,Origen,Destino,Permiso,Actualizacion
+SCADA_T_K,REAL,K,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_T_C,REAL,degC,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_C_molm3,REAL,mol/m3,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Q_kW,REAL,kW,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_U_kW,REAL,kW,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Tw_K,REAL,K,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Referencia_K,REAL,K,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Error_K,REAL,K,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Superficie,REAL,K/s,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Ganancia,REAL,K/s2,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Modo,DINT,1,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Alarma,DINT,1,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Edad_s,REAL,s,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_EnlaceOK,BOOL,1,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms
+SCADA_Automatico,BOOL,1,PLC o interprete ST,SCADA,solo lectura,PLC 10 ms; cliente 200-500 ms

@@ -1,0 +1,2 @@
+Destino,Modo,Simulado_s,Reloj_s,Llamada_completa_s,Ts_s,Periodo_mediano_s,Periodo_min_s,Periodo_max_s,Retraso_max_s,RTT_prom_s,RTT_max_s,Acuses,Perdidas,Delta_u_max_W,RTT_arranque_s
+local,5,10,10.1717667,20.62506,0.5,0.4944222,0.3440969,0.7170859,0.2665161,0.109647885,0.2654182,21,0,10.1233999438095,0.2257128

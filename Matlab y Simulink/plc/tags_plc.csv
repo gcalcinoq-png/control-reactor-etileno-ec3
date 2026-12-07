@@ -1,0 +1,76 @@
+Name,DataType,Dimensions,Scope,ExternalAccess,InitialValue,Description
+AbsE,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+AbsEd,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Age,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Alarm,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Bgain,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+CmdTw,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Conc,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Dt,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Edot,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Error,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Excess,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Exponent,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+FaultLatched,BOOL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Fconc,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+FilterA,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Fnom,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Frame,REAL,48,Program:RXA_Etileno_Auditado,None,0,Copia consistente de entrada
+FrameValid,BOOL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Gamma,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Gc,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Gt,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+HashA,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+HashB,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+HeatFactor,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+HiBits,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+HiU,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Iacc,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Idx,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Inext,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+InitDone,BOOL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Iused,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Kadapt,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno RXA v5
+Kinetic,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Kused,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno RXA v5
+LastSeq,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+LastTime,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+LoBits,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+LoU,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Mode,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+NewMode,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+PrevT,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+PrevU,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Qactual,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+RX_Enable,BOOL,,Program:RXA_Etileno_Auditado,Read/Write,0,Permiso de ensayo VIRTUAL
+RX_In,REAL,48,Program:RXA_Etileno_Auditado,Read/Write,0,Simulink escribe trama RXA v5 completa
+RX_Out,REAL,20,Program:RXA_Etileno_Auditado,Read Only,0,PLC publica respuesta con checksum
+RawU,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Ref,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Reply,REAL,20,Program:RXA_Etileno_Auditado,None,0,Instantanea de salida
+SCADA_Alarma,DINT,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Automatico,BOOL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision RXA v5
+SCADA_C_molm3,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Edad_s,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_EnlaceOK,BOOL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Error_K,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Ganancia,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision RXA v5
+SCADA_Modo,DINT,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision RXA v5
+SCADA_Q_kW,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Referencia_K,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Superficie,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_T_C,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_T_K,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SCADA_Tw_K,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision RXA v5
+SCADA_U_kW,REAL,,Program:RXA_Etileno_Auditado,Read Only,0,Supervision de solo lectura
+SatS,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+ScanAge,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+SeqIn,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Surface,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Temp,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+TwMax,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+TwMin,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Umax,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Vf,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+Watchdog,REAL,,Program:RXA_Etileno_Auditado,None,0,Calculo interno
+WordBits,DINT,,Program:RXA_Etileno_Auditado,None,0,Calculo interno

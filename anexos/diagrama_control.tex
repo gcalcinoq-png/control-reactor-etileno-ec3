@@ -1,0 +1,16 @@
+\begin{figure}[!htbp]\centering
+\begin{tikzpicture}[font=\small,node distance=4mm,
+ caja/.style={draw=azul,rounded corners=1pt,align=center,minimum height=10mm,text width=3.3cm},
+ flecha/.style={-{Stealth},thick}]
+\node[caja] (err) {Error y derivada\\$e=T-r$, $\dot e\simeq\widehat v-\dot r$};
+\node[caja,right=of err] (sup) {Superficie integral\\$s_I=\widehat{\dot e}+\lambda e+\gamma I$};
+\node[caja,right=of sup] (rob) {Acción robusta\\$K\operatorname{sat}(s_I/\phi)$};
+\node[caja,below=of err] (eq) {Aporte nominal\\$\widehat F-\ddot r+\lambda\widehat{\dot e}+\gamma\dot I_{ef}$};
+\node[caja,below=of sup] (sum) {Sumar y dividir por $b$\\$u_{raw}$ en W};
+\node[caja,below=of rob] (lim) {Límites de enfriamiento\\$u$ limitado en W};
+\draw[flecha] (err)--(sup);\draw[flecha] (sup)--(rob);\draw[flecha] (err)--(eq);
+\draw[flecha] (eq)--(sum);\draw[flecha] (rob.south) |- (sum.north east);
+\draw[flecha] (sum)--(lim);
+\end{tikzpicture}
+\caption{Cálculo discreto del AISMC.}\label{fig:bloques_aismc}
+\end{figure}

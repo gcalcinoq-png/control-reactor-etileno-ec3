@@ -1,0 +1,70 @@
+Tag,IndiceLogix,Variable,Tipo,Unidad,Origen,Destino,Acceso_gateway,Periodo
+RX_In,0,Seq,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,1,t,REAL,s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,2,c,REAL,mol/m3,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,3,T,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,4,q,REAL,W,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,5,r,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,6,rd,REAL,K/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,7,rdd,REAL,K/s2,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,8,Modo,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,9,TwMin,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,10,D,REAL,1/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,11,Cf,REAL,mol/m3,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,12,Kr,REAL,1/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,13,Theta,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,14,Tr,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,15,TwMax,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,16,Beta,REAL,K*m3/mol,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,17,Ell,REAL,1/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,18,Tfeed,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,19,Cth,REAL,J/K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,20,TauQ,REAL,s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,21,Lambda,REAL,1/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,22,GainK,REAL,K/s2,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,23,Phi,REAL,K/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,24,Gamma,REAL,1/s2,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,25,Polymer,REAL,m3/mol,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,26,AdaptE,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,27,AdaptEd,REAL,K/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,28,AdaptUp,REAL,K/s3,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,29,AdaptLeak,REAL,1/s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,30,Umin,REAL,W,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,31,Umax,REAL,W,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,32,Ts,REAL,s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,33,Imax,REAL,K*s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,34,DerivTau,REAL,s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,35,Tmin,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,36,Tmax,REAL,K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,37,Cmax,REAL,mol/m3,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,38,Qmax,REAL,W,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,39,Watchdog,REAL,s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,40,I0,REAL,K*s,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,41,AdaptMax,REAL,K/s2,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,42,Protocolo,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,43,Firma,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,44,Gnom,REAL,W/K,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,45,FletcherA,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,46,FletcherB,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_In,47,SeqEco,REAL,1,Simulink,PLC,lectura/escritura,0.5 s en prueba OPC propuesta
+RX_Out,0,Seq,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,1,u,REAL,W,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,2,e,REAL,K,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,3,s,REAL,K/s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,4,I,REAL,K*s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,5,Alarma,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,6,Vf,REAL,K/s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,7,Fnom,REAL,K/s2,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,8,K,REAL,K/s2,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,9,Ts,REAL,s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,10,Modo,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,11,tEco,REAL,s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,12,Edad,REAL,s,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,13,cEco,REAL,mol/m3,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,14,TEco,REAL,K,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,15,qEco,REAL,W,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,16,Protocolo,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,17,FletcherA,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,18,FletcherB,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Out,19,SeqEco,REAL,1,PLC,Simulink y SCADA,solo lectura,0.5 s en prueba OPC propuesta
+RX_Enable,,Permiso ensayo,BOOL,1,Simulink por gateway,PLC,lectura/escritura,inicio y fin de ensayo

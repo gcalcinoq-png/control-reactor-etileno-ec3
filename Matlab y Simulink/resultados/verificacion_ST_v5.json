@@ -1,0 +1,20 @@
+{
+  "4": {
+    "nominal_W": 19000.0,
+    "above_reference_W": 65000.0,
+    "rejects_corruption": true,
+    "rejects_skipped_sequence": true,
+    "latches_watchdog": true,
+    "resets": true,
+    "latches_invalid_temperature": true
+  },
+  "5": {
+    "nominal_W": 19000.0,
+    "above_reference_W": 65000.0,
+    "rejects_corruption": true,
+    "rejects_skipped_sequence": true,
+    "latches_watchdog": true,
+    "resets": true,
+    "latches_invalid_temperature": true
+  }
+}

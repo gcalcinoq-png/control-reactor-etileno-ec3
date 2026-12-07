@@ -1,0 +1,16 @@
+{
+  "configured": false,
+  "target": "laboratorio",
+  "endpoint": "",
+  "nodes": {
+    "input": "",
+    "output": "",
+    "enable": ""
+  },
+  "security_string": "",
+  "username_env": "RX_OPC_USER",
+  "password_env": "RX_OPC_PASSWORD",
+  "request_timeout_s": 2.0,
+  "reset_timeout_s": 3.0,
+  "poll_s": 0.001
+}

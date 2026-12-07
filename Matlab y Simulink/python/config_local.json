@@ -1,0 +1,16 @@
+{
+  "configured": true,
+  "target": "servidor_simulado_ST",
+  "endpoint": "opc.tcp://127.0.0.1:48551/reactor/",
+  "nodes": {
+    "input": "ns=2;s=RX_In",
+    "output": "ns=2;s=RX_Out",
+    "enable": "ns=2;s=RX_Enable"
+  },
+  "security_string": "",
+  "username_env": "",
+  "password_env": "",
+  "request_timeout_s": 2.0,
+  "reset_timeout_s": 3.0,
+  "poll_s": 0.001
+}
